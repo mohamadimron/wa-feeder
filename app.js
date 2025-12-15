@@ -68,6 +68,11 @@ app.get('/profile', (req, res) => {
   res.sendFile(path.join(__dirname, 'views', 'profile.html'));
 });
 
+// 404 Error Handler - harus ditempatkan setelah semua routes
+app.get('*', (req, res) => {
+  res.status(404).sendFile(path.join(__dirname, 'views', '404.html'));
+});
+
 // Socket.IO
 io.on('connection', (socket) => {
   logger.info('New client connected via Socket.IO');
