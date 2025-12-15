@@ -9,6 +9,11 @@ const app = express();
 const server = http.createServer(app);
 const io = socketIo(server);
 
+// Route untuk favicon agar tidak menghasilkan error 404
+app.get('/favicon.ico', (req, res) => {
+  res.status(204).send(); // No Content
+});
+
 // Setup Winston Logger
 const logger = winston.createLogger({
   level: 'info',

@@ -148,3 +148,275 @@
 {"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:10:00.630Z"}
 {"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:10:00.703Z"}
 {"level":"info","message":"Log inserted into DB with ID 28","service":"dashboard-app","timestamp":"2025-12-15T05:10:00.713Z"}
+{"level":"info","message":"Server is running on port 3000","service":"dashboard-app","timestamp":"2025-12-15T05:11:31.257Z"}
+{"level":"info","message":"Connected to SQLite database.","service":"dashboard-app","timestamp":"2025-12-15T05:11:31.262Z"}
+{"level":"info","message":"Logs table ready.","service":"dashboard-app","timestamp":"2025-12-15T05:11:31.267Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:11:31.760Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:11:31.886Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:11:33.885Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:12:09.469Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:12:09.847Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:12:09.906Z"}
+{"level":"info","message":"Log inserted into DB with ID 29","service":"dashboard-app","timestamp":"2025-12-15T05:12:09.921Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:12:10.878Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:12:10.999Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:12:11.063Z"}
+{"level":"info","message":"Log inserted into DB with ID 30","service":"dashboard-app","timestamp":"2025-12-15T05:12:11.072Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:12:12.551Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:12:12.677Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:12:12.735Z"}
+{"level":"info","message":"Log inserted into DB with ID 31","service":"dashboard-app","timestamp":"2025-12-15T05:12:12.744Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:12:13.389Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:12:13.523Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:12:13.583Z"}
+{"level":"info","message":"Log inserted into DB with ID 32","service":"dashboard-app","timestamp":"2025-12-15T05:12:13.591Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:17:15.025Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:17:15.708Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:17:15.768Z"}
+{"level":"info","message":"Log inserted into DB with ID 33","service":"dashboard-app","timestamp":"2025-12-15T05:17:15.775Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:17:18.205Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:17:18.375Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:17:18.430Z"}
+{"level":"info","message":"Log inserted into DB with ID 34","service":"dashboard-app","timestamp":"2025-12-15T05:17:18.439Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:17:18.923Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:17:19.018Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:17:19.083Z"}
+{"level":"info","message":"Log inserted into DB with ID 35","service":"dashboard-app","timestamp":"2025-12-15T05:17:19.093Z"}
+{"level":"info","message":"Server is running on port 3000","service":"dashboard-app","timestamp":"2025-12-15T05:18:43.024Z"}
+{"level":"info","message":"Connected to SQLite database.","service":"dashboard-app","timestamp":"2025-12-15T05:18:43.030Z"}
+{"level":"info","message":"Logs table ready.","service":"dashboard-app","timestamp":"2025-12-15T05:18:43.035Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:18:44.897Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:18:46.854Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:18:47.422Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:18:47.475Z"}
+{"level":"info","message":"Log inserted into DB with ID 36","service":"dashboard-app","timestamp":"2025-12-15T05:18:47.489Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:18:48.952Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:18:49.033Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:18:49.097Z"}
+{"level":"info","message":"Log inserted into DB with ID 37","service":"dashboard-app","timestamp":"2025-12-15T05:18:49.107Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:18:49.670Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:18:49.786Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:18:49.845Z"}
+{"level":"info","message":"Log inserted into DB with ID 38","service":"dashboard-app","timestamp":"2025-12-15T05:18:49.857Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:18:52.805Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:18:52.926Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:18:52.983Z"}
+{"level":"info","message":"Log inserted into DB with ID 39","service":"dashboard-app","timestamp":"2025-12-15T05:18:52.997Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:18:53.814Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:18:53.892Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:18:53.951Z"}
+{"level":"info","message":"Log inserted into DB with ID 40","service":"dashboard-app","timestamp":"2025-12-15T05:18:53.961Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:27:07.414Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:27:07.836Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:27:07.905Z"}
+{"level":"info","message":"Log inserted into DB with ID 41","service":"dashboard-app","timestamp":"2025-12-15T05:27:07.916Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:27:08.510Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:27:08.601Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:27:08.663Z"}
+{"level":"info","message":"Log inserted into DB with ID 42","service":"dashboard-app","timestamp":"2025-12-15T05:27:08.669Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:27:09.960Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:27:10.073Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:27:10.134Z"}
+{"level":"info","message":"Log inserted into DB with ID 43","service":"dashboard-app","timestamp":"2025-12-15T05:27:10.141Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:27:27.693Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:27:27.785Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:27:27.846Z"}
+{"level":"info","message":"Log inserted into DB with ID 44","service":"dashboard-app","timestamp":"2025-12-15T05:27:27.859Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:27:28.963Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:27:29.048Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:27:29.110Z"}
+{"level":"info","message":"Log inserted into DB with ID 45","service":"dashboard-app","timestamp":"2025-12-15T05:27:29.115Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:28:35.532Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:28:36.526Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:28:36.597Z"}
+{"level":"info","message":"Log inserted into DB with ID 46","service":"dashboard-app","timestamp":"2025-12-15T05:28:36.604Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:28:37.687Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:28:37.829Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:28:37.889Z"}
+{"level":"info","message":"Log inserted into DB with ID 47","service":"dashboard-app","timestamp":"2025-12-15T05:28:37.896Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:28:39.098Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:28:39.193Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:28:39.269Z"}
+{"level":"info","message":"Log inserted into DB with ID 48","service":"dashboard-app","timestamp":"2025-12-15T05:28:39.280Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:28:40.384Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:28:40.500Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:28:40.562Z"}
+{"level":"info","message":"Log inserted into DB with ID 49","service":"dashboard-app","timestamp":"2025-12-15T05:28:40.569Z"}
+{"level":"info","message":"Server is running on port 3000","service":"dashboard-app","timestamp":"2025-12-15T05:38:05.835Z"}
+{"level":"info","message":"Connected to SQLite database.","service":"dashboard-app","timestamp":"2025-12-15T05:38:05.840Z"}
+{"level":"info","message":"Logs table ready.","service":"dashboard-app","timestamp":"2025-12-15T05:38:05.844Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:38:06.914Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:38:09.708Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:38:10.901Z"}
+{"level":"info","message":"Server is running on port 3000","service":"dashboard-app","timestamp":"2025-12-15T05:39:31.867Z"}
+{"level":"info","message":"Connected to SQLite database.","service":"dashboard-app","timestamp":"2025-12-15T05:39:31.872Z"}
+{"level":"info","message":"Logs table ready.","service":"dashboard-app","timestamp":"2025-12-15T05:39:31.877Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:39:32.933Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:39:34.686Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:39:35.318Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:39:35.382Z"}
+{"level":"info","message":"Log inserted into DB with ID 50","service":"dashboard-app","timestamp":"2025-12-15T05:39:35.392Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:39:38.631Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:39:38.844Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:39:38.905Z"}
+{"level":"info","message":"Log inserted into DB with ID 51","service":"dashboard-app","timestamp":"2025-12-15T05:39:38.920Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:39:42.080Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:39:42.199Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:39:42.270Z"}
+{"level":"info","message":"Log inserted into DB with ID 52","service":"dashboard-app","timestamp":"2025-12-15T05:39:42.281Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:39:44.552Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:39:44.730Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:39:44.793Z"}
+{"level":"info","message":"Log inserted into DB with ID 53","service":"dashboard-app","timestamp":"2025-12-15T05:39:44.799Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:39:53.155Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:39:53.322Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:39:53.429Z"}
+{"level":"info","message":"Log inserted into DB with ID 54","service":"dashboard-app","timestamp":"2025-12-15T05:39:53.443Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:39:54.533Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:39:54.690Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:39:54.747Z"}
+{"level":"info","message":"Log inserted into DB with ID 55","service":"dashboard-app","timestamp":"2025-12-15T05:39:54.759Z"}
+{"level":"info","message":"Server is running on port 3000","service":"dashboard-app","timestamp":"2025-12-15T05:41:03.288Z"}
+{"level":"info","message":"Connected to SQLite database.","service":"dashboard-app","timestamp":"2025-12-15T05:41:03.293Z"}
+{"level":"info","message":"Logs table ready.","service":"dashboard-app","timestamp":"2025-12-15T05:41:03.298Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:41:04.339Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:41:04.927Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:41:04.934Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:41:06.450Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:41:06.810Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:41:06.871Z"}
+{"level":"info","message":"Log inserted into DB with ID 56","service":"dashboard-app","timestamp":"2025-12-15T05:41:06.883Z"}
+{"level":"info","message":"Server is running on port 3000","service":"dashboard-app","timestamp":"2025-12-15T05:41:10.843Z"}
+{"level":"info","message":"Connected to SQLite database.","service":"dashboard-app","timestamp":"2025-12-15T05:41:10.848Z"}
+{"level":"info","message":"Logs table ready.","service":"dashboard-app","timestamp":"2025-12-15T05:41:10.853Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:41:11.190Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:41:11.903Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:41:11.908Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:43:34.430Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:43:34.894Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:43:34.955Z"}
+{"level":"info","message":"Log inserted into DB with ID 57","service":"dashboard-app","timestamp":"2025-12-15T05:43:34.964Z"}
+{"level":"info","message":"Server is running on port 3000","service":"dashboard-app","timestamp":"2025-12-15T05:47:04.312Z"}
+{"level":"info","message":"Connected to SQLite database.","service":"dashboard-app","timestamp":"2025-12-15T05:47:04.317Z"}
+{"level":"info","message":"Logs table ready.","service":"dashboard-app","timestamp":"2025-12-15T05:47:04.322Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:05.966Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:06.436Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:06.891Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:07.623Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:08.106Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:47:08.171Z"}
+{"level":"info","message":"Log inserted into DB with ID 58","service":"dashboard-app","timestamp":"2025-12-15T05:47:08.183Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:10.192Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:10.273Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:47:10.336Z"}
+{"level":"info","message":"Log inserted into DB with ID 59","service":"dashboard-app","timestamp":"2025-12-15T05:47:10.344Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:15.759Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:16.037Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-15T05:47:16.052Z"}
+{"level":"info","message":"Log inserted into DB with ID 60","service":"dashboard-app","timestamp":"2025-12-15T05:47:16.059Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:17.072Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:17.240Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:24.017Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:24.389Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:25.592Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:26.026Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:27.079Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:27.378Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:29.557Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:29.768Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:30.851Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:31.106Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:34.786Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:47:35.082Z"}
+{"level":"info","message":"Server is running on port 3000","service":"dashboard-app","timestamp":"2025-12-15T05:51:11.789Z"}
+{"level":"info","message":"Connected to SQLite database.","service":"dashboard-app","timestamp":"2025-12-15T05:51:11.793Z"}
+{"level":"info","message":"Logs table ready.","service":"dashboard-app","timestamp":"2025-12-15T05:51:11.798Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:12.739Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:12.890Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:14.890Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:16.633Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:17.143Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:51:17.206Z"}
+{"level":"info","message":"Log inserted into DB with ID 61","service":"dashboard-app","timestamp":"2025-12-15T05:51:17.223Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:18.593Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:18.711Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:51:18.770Z"}
+{"level":"info","message":"Log inserted into DB with ID 62","service":"dashboard-app","timestamp":"2025-12-15T05:51:18.778Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:20.241Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:20.335Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:51:20.398Z"}
+{"level":"info","message":"Log inserted into DB with ID 63","service":"dashboard-app","timestamp":"2025-12-15T05:51:20.408Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:20.727Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:20.828Z"}
+{"level":"info","message":"Client connected and loaded dashboard.","service":"dashboard-app","timestamp":"2025-12-15T05:51:20.887Z"}
+{"level":"info","message":"Log inserted into DB with ID 64","service":"dashboard-app","timestamp":"2025-12-15T05:51:20.898Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:23.983Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:27.839Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:30.042Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:30.226Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:32.326Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:32.404Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-15T05:51:32.498Z"}
+{"level":"info","message":"Log inserted into DB with ID 65","service":"dashboard-app","timestamp":"2025-12-15T05:51:32.509Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:33.013Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:33.090Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:42.173Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:42.516Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:43.348Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:43.565Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:44.252Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:44.445Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:44.948Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:45.148Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-15T05:51:45.206Z"}
+{"level":"info","message":"Log inserted into DB with ID 66","service":"dashboard-app","timestamp":"2025-12-15T05:51:45.219Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:45.842Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:46.073Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:52.507Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:51:52.771Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:52:09.480Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:52:09.690Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-15T05:52:09.745Z"}
+{"level":"info","message":"Log inserted into DB with ID 67","service":"dashboard-app","timestamp":"2025-12-15T05:52:09.756Z"}
+{"level":"info","message":"Server is running on port 3000","service":"dashboard-app","timestamp":"2025-12-15T05:55:00.999Z"}
+{"level":"info","message":"Connected to SQLite database.","service":"dashboard-app","timestamp":"2025-12-15T05:55:01.004Z"}
+{"level":"info","message":"Logs table ready.","service":"dashboard-app","timestamp":"2025-12-15T05:55:01.009Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:03.703Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:04.992Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:05.203Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-15T05:55:05.251Z"}
+{"level":"info","message":"Log inserted into DB with ID 68","service":"dashboard-app","timestamp":"2025-12-15T05:55:05.261Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:05.896Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:06.416Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:06.603Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-15T05:55:06.631Z"}
+{"level":"info","message":"Log inserted into DB with ID 69","service":"dashboard-app","timestamp":"2025-12-15T05:55:06.639Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:06.921Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:14.368Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:14.579Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:15.407Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:15.583Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:16.196Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:16.213Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-15T05:55:16.273Z"}
+{"level":"info","message":"Log inserted into DB with ID 70","service":"dashboard-app","timestamp":"2025-12-15T05:55:16.283Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:18.448Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:18.582Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-15T05:55:18.647Z"}
+{"level":"info","message":"Log inserted into DB with ID 71","service":"dashboard-app","timestamp":"2025-12-15T05:55:18.658Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:23.477Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:23.600Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:31.542Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:31.734Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:32.054Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-15T05:55:32.120Z"}
+{"level":"info","message":"Log inserted into DB with ID 72","service":"dashboard-app","timestamp":"2025-12-15T05:55:32.138Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:32.951Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:33.040Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:34.318Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:34.483Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:34.866Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:55:34.893Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-15T05:55:34.953Z"}
+{"level":"info","message":"Log inserted into DB with ID 73","service":"dashboard-app","timestamp":"2025-12-15T05:55:34.966Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-15T05:56:16.637Z"}
