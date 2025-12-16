@@ -69,6 +69,27 @@ app.get('/profile', (req, res) => {
   res.sendFile(path.join(__dirname, 'views', 'profile.html'));
 });
 
+// Add route to fetch logs from PostgreSQL
+app.get('/api/logs', async (req, res) => {
+  try {
+    const limit = parseInt(req.query.limit) || 100; // Default to 100 logs
+    const offset = parseInt(req.query.offset) || 0;
+
+    const query = `
+      SELECT id, level, message, timestamp
+      FROM logs
+      ORDER BY timestamp DESC
+      LIMIT $1 OFFSET $2;
+    `;
+
+    const result = await postgresDb.query(query, [limit, offset]);
+    res.json(result.rows);
+  } catch (error) {
+    logger.error('Error fetching logs from database:', error.message);
+    res.status(500).json({ error: 'Failed to fetch logs' });
+  }
+});
+
 app.get('/settings', (req, res) => {
   res.sendFile(path.join(__dirname, 'views', 'settings.html'));
 });

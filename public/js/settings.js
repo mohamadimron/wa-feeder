@@ -250,8 +250,54 @@ document.addEventListener('DOMContentLoaded', function() {
     socket.emit('log_event', { level, message });
   };
 
+  // Function to load initial logs from database
+  async function loadInitialLogs() {
+    try {
+      const response = await fetch('/api/logs?limit=50'); // Get last 50 logs
+      if (response.ok) {
+        const logs = await response.json();
+        // Sort logs by timestamp (oldest first) to add them in chronological order
+        logs.sort((a, b) => new Date(a.timestamp) - new Date(b.timestamp));
+
+        // Add logs to the log output, but don't duplicate with existing logs
+        logs.forEach(log => {
+          // Check if this log already exists (based on timestamp and message)
+          const existingLogs = logOutput.querySelectorAll('.log-entry');
+          let exists = false;
+
+          for (let i = 0; i < existingLogs.length; i++) {
+            const existingMsg = existingLogs[i].textContent;
+            if (existingMsg.includes(log.message)) {
+              exists = true;
+              break;
+            }
+          }
+
+          if (!exists) {
+            const logEntry = {
+              level: log.level,
+              message: log.message,
+              timestamp: log.timestamp
+            };
+            addLogEntry(logEntry);
+          }
+        });
+
+        updateLogCounter();
+        console.log(`Loaded ${logs.length} initial logs from database`);
+      } else {
+        console.error('Failed to load logs from database:', response.statusText);
+      }
+    } catch (error) {
+      console.error('Error loading logs from database:', error);
+    }
+  }
+
   // Request current status when page loads
   socket.emit('get_status');
+
+  // Load initial logs from database
+  loadInitialLogs();
 
   // Initialize log counter
   updateLogCounter();

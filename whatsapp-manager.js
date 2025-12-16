@@ -468,25 +468,38 @@ class WhatsAppManager {
   logEvent(level, message) {
     // Log to Winston
     this.logger.log(level, message);
-    
+
     // Emit to frontend via Socket.IO
     const logEntry = {
       level,
       message,
       timestamp: new Date().toISOString()
     };
-    
+
     this.io.emit('whatsapp_log', logEntry);
-    
-    // Optionally save to database
+
+    // Save to SQLite database (for existing functionality)
     if (this.db) {
       const stmt = this.db.prepare('INSERT INTO logs (level, message, timestamp) VALUES (?, ?, ?)');
       stmt.run([level, message, logEntry.timestamp], function(err) {
         if (err) {
-          console.error('Error inserting log into DB:', err.message);
+          console.error('Error inserting log into SQLite DB:', err.message);
         }
       });
       stmt.finalize();
+    }
+
+    // Save to PostgreSQL database
+    if (this.postgresDb) {
+      const insertQuery = `
+        INSERT INTO logs (level, message, timestamp)
+        VALUES ($1, $2, $3);
+      `;
+
+      this.postgresDb.query(insertQuery, [level, message, new Date()])
+        .catch(error => {
+          this.logger.error('Error inserting log into PostgreSQL DB:', error.message);
+        });
     }
   }
 
