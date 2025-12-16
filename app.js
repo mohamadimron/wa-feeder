@@ -4,6 +4,7 @@ const socketIo = require('socket.io');
 const path = require('path');
 const sqlite3 = require('sqlite3').verbose();
 const winston = require('winston');
+const WhatsAppManager = require('./whatsapp-manager');
 
 const app = express();
 const server = http.createServer(app);
@@ -68,17 +69,53 @@ app.get('/profile', (req, res) => {
   res.sendFile(path.join(__dirname, 'views', 'profile.html'));
 });
 
+app.get('/settings', (req, res) => {
+  res.sendFile(path.join(__dirname, 'views', 'settings.html'));
+});
+
 // 404 Error Handler - harus ditempatkan setelah semua routes
 app.get('*', (req, res) => {
   res.status(404).sendFile(path.join(__dirname, 'views', '404.html'));
 });
 
+// Initialize WhatsApp Manager
+const whatsappManager = new WhatsAppManager(io, logger, db);
+
+// Start WhatsApp connection on app startup to use existing session if available
+setTimeout(async () => {
+  console.log('Initializing WhatsApp connection on app startup...');
+  await whatsappManager.start();
+}, 5000); // Increased delay to ensure server is fully initialized and to avoid race conditions
+
 // Socket.IO
 io.on('connection', (socket) => {
   logger.info('New client connected via Socket.IO');
 
+  // Send current status to new client
+  socket.emit('whatsapp_status', {
+    status: whatsappManager.getStatus().status,
+    message: 'Connected to server'
+  });
+
   socket.on('disconnect', () => {
     logger.info('Client disconnected from Socket.IO');
+  });
+
+  // Handle WhatsApp connection start
+  socket.on('start_whatsapp', () => {
+    logger.info('Received request to start WhatsApp connection');
+    whatsappManager.start();
+  });
+
+  // Handle WhatsApp connection stop
+  socket.on('stop_whatsapp', () => {
+    logger.info('Received request to stop WhatsApp connection');
+    whatsappManager.stop();
+  });
+
+  // Handle getting current status
+  socket.on('get_status', () => {
+    socket.emit('whatsapp_status', whatsappManager.getStatus());
   });
 
   // Contoh event untuk logging dari client-side
@@ -101,7 +138,7 @@ io.on('connection', (socket) => {
 
 });
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 4000;
 server.listen(PORT, () => {
   logger.info(`Server is running on port ${PORT}`);
 });
