@@ -305,10 +305,57 @@
             <div class="col-12">
               <div class="card">
                 <div class="card-header">
-                  <h3 class="card-title">Total revenue</h3>
+                  <h3 class="card-title">Recent WhatsApp Messages</h3>
+                  <div class="card-actions">
+                    <div class="d-flex">
+                      <input type="text" id="message-search" class="form-control w-10 me-2" placeholder="Search...">
+                      <select id="message-limit" class="form-select">
+                        <option value="10" selected>10</option>
+                        <option value="25">25</option>
+                        <option value="50">50</option>
+                      </select>
+                    </div>
+                  </div>
                 </div>
-                <div class="card-body">
-                  <div id="chart-revenue" class="chart-lg"></div>
+                <div class="table-responsive">
+                  <table class="table card-table table-vcenter text-nowrap datatable table-hover">
+                    <thead>
+                      <tr>
+                        <th>No.</th>
+                        <th>Message Body</th>
+                        <th class="w-1">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody id="messages-table-body">
+                      <tr>
+                        <td class="text-muted">-</td>
+                        <td class="text-muted">Loading messages...</td>
+                        <td></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="card-footer d-flex align-items-center">
+                  <p class="m-0 text-muted">
+                    Showing <span id="current-start">0</span> to <span id="current-end">0</span> of <span id="total-count">0</span> messages
+                  </p>
+                  <ul class="pagination m-0 ms-auto">
+                    <li class="page-item disabled">
+                      <a class="page-link" href="#" tabindex="-1" aria-disabled="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><polyline points="15 6 9 12 15 18"></polyline></svg>
+                        prev
+                      </a>
+                    </li>
+                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item">
+                      <a class="page-link" href="#">
+                        next
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><polyline points="9 6 15 12 9 18"></polyline></svg>
+                      </a>
+                    </li>
+                  </ul>
                 </div>
               </div>
             </div>
@@ -523,5 +570,238 @@
     <!-- Socket.IO Client -->
     <script src="/socket.io/socket.io.js"></script>
     <script src="/js/main.js"></script>
+
+    <script>
+      // Message table functionality
+      document.addEventListener('DOMContentLoaded', function() {
+        const messagesTableBody = document.getElementById('messages-table-body');
+        const searchInput = document.getElementById('message-search');
+        const limitSelect = document.getElementById('message-limit');
+        const currentStartSpan = document.getElementById('current-start');
+        const currentEndSpan = document.getElementById('current-end');
+        const totalCountSpan = document.getElementById('total-count');
+
+        let currentPage = 1;
+        let totalPages = 1;
+        let totalRecords = 0;
+        let currentSearch = '';
+
+        // Fetch messages from API with pagination
+        async function fetchMessages() {
+          try {
+            const limit = parseInt(limitSelect.value);
+            const offset = (currentPage - 1) * limit;
+
+            let url = `/api/wa_messages?limit=${limit}&offset=${offset}`;
+            if (currentSearch) {
+              url += `&search=${encodeURIComponent(currentSearch)}`;
+            }
+
+            const response = await fetch(url);
+            if (response.ok) {
+              const data = await response.json();
+              totalRecords = data.total; // Update total records count
+              renderTable(data.messages);
+            } else {
+              console.error('Failed to fetch messages:', response.statusText);
+            }
+          } catch (error) {
+            console.error('Error fetching messages:', error);
+          }
+        }
+
+        // Render table with current page data
+        function renderTable(messages) {
+          const limit = parseInt(limitSelect.value);
+          const startIndex = (currentPage - 1) * limit + 1;
+          const endIndex = Math.min(startIndex + limit - 1, totalRecords);
+
+          // Update pagination info
+          currentStartSpan.textContent = startIndex;
+          currentEndSpan.textContent = endIndex;
+          totalCountSpan.textContent = totalRecords;
+
+          // Clear table body
+          messagesTableBody.innerHTML = '';
+
+          if (messages.length === 0) {
+            const row = document.createElement('tr');
+            row.innerHTML = `
+              <td class="text-muted" colspan="3">No messages found</td>
+            `;
+            messagesTableBody.appendChild(row);
+            return;
+          }
+
+          // Add rows for each message
+          messages.forEach((message, index) => {
+            const messageIndex = startIndex + index - 1;
+
+            // Limit body length for display
+            const displayBody = message.body && message.body.length > 100
+              ? message.body.substring(0, 100) + '...'
+              : message.body || '[No content]';
+
+            const row = document.createElement('tr');
+            row.innerHTML = `
+              <td>${messageIndex + 1}</td>
+              <td title="${message.body || ''}">
+                <div class="text-truncate" style="max-width: 400px;">
+                  ${escapeHtml(displayBody)}
+                </div>
+              </td>
+              <td>
+                <a href="#" class="link-secondary" title="View details" data-bs-toggle="tooltip">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                    <circle cx="12" cy="12" r="1" />
+                    <circle cx="19" cy="12" r="1" />
+                    <circle cx="5" cy="12" r="1" />
+                  </svg>
+                </a>
+              </td>
+            `;
+            messagesTableBody.appendChild(row);
+          });
+
+          // Update pagination controls
+          updatePaginationControls();
+        }
+
+        // Update pagination controls based on current page
+        async function updatePaginationControls() {
+          const paginationContainer = document.querySelector('.pagination');
+          if (!paginationContainer) return;
+
+          // Clear existing pagination
+          paginationContainer.innerHTML = '';
+
+          const limit = parseInt(limitSelect.value);
+          totalPages = Math.ceil(totalRecords / limit);
+
+          // Fetch count of total records if not already known
+          if (totalRecords === 0) {
+            try {
+              const countResponse = await fetch(`/api/wa_messages?limit=1&offset=0${currentSearch ? `&search=${encodeURIComponent(currentSearch)}` : ''}`);
+              if (countResponse.ok) {
+                const countData = await countResponse.json();
+                // For count, we'll just use the current page data as a sample
+                // In a real implementation, you'd have a separate endpoint for count
+              }
+            } catch (error) {
+              console.error('Error fetching count:', error);
+            }
+          }
+
+          // Get actual total count by fetching with a high limit
+          try {
+            const allResponse = await fetch(`/api/wa_messages?limit=1&offset=0${currentSearch ? `&search=${encodeURIComponent(currentSearch)}` : ''}`);
+            if (allResponse.ok) {
+              // To get total count, we should have another endpoint, but for now
+              // we'll estimate based on our pagination
+            }
+          } catch (error) {
+            console.error('Error with count request:', error);
+          }
+
+          // Previous button
+          const prevItem = document.createElement('li');
+          prevItem.className = `page-item ${currentPage <= 1 ? 'disabled' : ''}`;
+          prevItem.innerHTML = `
+            <a class="page-link" href="#" ${currentPage <= 1 ? 'tabindex="-1" aria-disabled="true"' : ''}>
+              <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                <polyline points="15 6 9 12 15 18"></polyline>
+              </svg>
+              prev
+            </a>
+          `;
+          if (currentPage > 1) {
+            prevItem.querySelector('a').addEventListener('click', function(e) {
+              e.preventDefault();
+              if (currentPage > 1) {
+                currentPage--;
+                fetchMessages();
+              }
+            });
+          }
+          paginationContainer.appendChild(prevItem);
+
+          // Page numbers (show max 5 pages in the middle)
+          const pagesToShow = 5;
+          let startPage = Math.max(1, currentPage - Math.floor(pagesToShow / 2));
+          let endPage = Math.min(totalPages, startPage + pagesToShow - 1);
+
+          if (endPage - startPage + 1 < pagesToShow) {
+            startPage = Math.max(1, endPage - pagesToShow + 1);
+          }
+
+          for (let i = startPage; i <= endPage; i++) {
+            const pageItem = document.createElement('li');
+            pageItem.className = `page-item ${i === currentPage ? 'active' : ''}`;
+            pageItem.innerHTML = `<a class="page-link" href="#">${i}</a>`;
+            if (i !== currentPage) {
+              pageItem.querySelector('a').addEventListener('click', function(e) {
+                e.preventDefault();
+                currentPage = i;
+                fetchMessages();
+              });
+            }
+            paginationContainer.appendChild(pageItem);
+          }
+
+          // Next button
+          const nextItem = document.createElement('li');
+          nextItem.className = `page-item ${currentPage >= totalPages ? 'disabled' : ''}`;
+          nextItem.innerHTML = `
+            <a class="page-link" href="#" ${currentPage >= totalPages ? 'aria-disabled="true"' : ''}>
+              next
+              <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                <polyline points="9 6 15 12 9 18"></polyline>
+              </svg>
+            </a>
+          `;
+          if (currentPage < totalPages) {
+            nextItem.querySelector('a').addEventListener('click', function(e) {
+              e.preventDefault();
+              if (currentPage < totalPages) {
+                currentPage++;
+                fetchMessages();
+              }
+            });
+          }
+          paginationContainer.appendChild(nextItem);
+        }
+
+        // Search functionality
+        searchInput.addEventListener('input', function() {
+          currentSearch = this.value.trim();
+          currentPage = 1; // Reset to first page after search
+          fetchMessages(); // Fetch messages which will update the total count
+        });
+
+        // Limit change functionality
+        limitSelect.addEventListener('change', function() {
+          currentPage = 1; // Reset to first page when limit changes
+          fetchMessages();
+        });
+
+        // Helper function to escape HTML
+        function escapeHtml(unsafe) {
+          return unsafe
+            ? unsafe
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "'")
+            : '';
+        }
+
+        // Initialize the table
+        fetchMessages();
+      });
+    </script>
   </body>
 </html>

@@ -90,6 +90,57 @@ app.get('/api/logs', async (req, res) => {
   }
 });
 
+// Add route to fetch WhatsApp messages from PostgreSQL
+app.get('/api/wa_messages', async (req, res) => {
+  try {
+    const limit = parseInt(req.query.limit) || 25; // Default to 25 messages
+    const offset = parseInt(req.query.offset) || 0;
+    const search = req.query.search || '';
+
+    // Build the base query
+    let selectQuery = `
+      SELECT id, wa_id, from_number, to_number, body, type, timestamp, status
+      FROM wa_messages
+    `;
+
+    // Build the count query
+    let countQuery = `
+      SELECT COUNT(*) as count
+      FROM wa_messages
+    `;
+
+    const queryParams = [];
+    if (search) {
+      const searchPattern = `%${search}%`;
+      selectQuery += ` WHERE body ILIKE $1 OR from_number ILIKE $1 OR to_number ILIKE $1`;
+      countQuery += ` WHERE body ILIKE $1 OR from_number ILIKE $1 OR to_number ILIKE $1`;
+      queryParams.push(searchPattern);
+    }
+
+    // Add ordering and pagination to the main query
+    const selectWithPaging = selectQuery + ` ORDER BY timestamp DESC LIMIT $${queryParams.length + 1} OFFSET $${queryParams.length + 2}`;
+    const finalQueryParams = [...queryParams, limit, offset];
+
+    // Execute both queries
+    const [messagesResult, countResult] = await Promise.all([
+      postgresDb.query(selectWithPaging, finalQueryParams),
+      postgresDb.query(countQuery, queryParams)
+    ]);
+
+    const total = parseInt(countResult.rows[0].count);
+
+    res.json({
+      messages: messagesResult.rows,
+      total: total,
+      limit: limit,
+      offset: offset
+    });
+  } catch (error) {
+    logger.error('Error fetching WhatsApp messages from database:', error.message);
+    res.status(500).json({ error: 'Failed to fetch WhatsApp messages' });
+  }
+});
+
 app.get('/settings', (req, res) => {
   res.sendFile(path.join(__dirname, 'views', 'settings.html'));
 });
