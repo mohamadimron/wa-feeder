@@ -78,8 +78,11 @@ app.get('*', (req, res) => {
   res.status(404).sendFile(path.join(__dirname, 'views', '404.html'));
 });
 
+// Initialize PostgreSQL connection
+const postgresDb = require('./config/postgres');
+
 // Initialize WhatsApp Manager
-const whatsappManager = new WhatsAppManager(io, logger, db);
+const whatsappManager = new WhatsAppManager(io, logger, db, postgresDb);
 
 // Start WhatsApp connection on app startup to use existing session if available
 setTimeout(async () => {
