@@ -20,6 +20,15 @@
       body {
         font-feature-settings: 'cv03', 'cv04', 'cv11';
       }
+
+      /* Style for clickable rows */
+      .clickable-row {
+        cursor: pointer;
+      }
+
+      .clickable-row:hover {
+        background-color: var(--tblr-bg-color, #f8f9fa) !important;
+      }
     </style>
   </head>
   <body >
@@ -643,6 +652,9 @@
               : message.body || '[No content]';
 
             const row = document.createElement('tr');
+            row.setAttribute('data-message-id', message.id);
+            row.setAttribute('data-message-body', escapeHtml(message.body || ''));
+            row.classList.add('clickable-row');
             row.innerHTML = `
               <td>${messageIndex + 1}</td>
               <td title="${message.body || ''}">
@@ -651,16 +663,53 @@
                 </div>
               </td>
               <td>
-                <a href="#" class="link-secondary" title="View details" data-bs-toggle="tooltip">
-                  <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
-                    <circle cx="12" cy="12" r="1" />
-                    <circle cx="19" cy="12" r="1" />
-                    <circle cx="5" cy="12" r="1" />
-                  </svg>
-                </a>
+                <button type="button" class="btn btn-outline-primary btn-sm" data-message-id="${message.id}" data-message-body="${escapeHtml(message.body || '')}" data-bs-toggle="modal" data-bs-target="#messageModal">
+                  View
+                </button>
               </td>
             `;
+
+            // Add click event to the entire row
+            row.addEventListener('click', function(e) {
+              // Don't trigger row click if the view button was clicked (it has its own handler)
+              if (e.target.tagName !== 'BUTTON') {
+                const messageId = this.getAttribute('data-message-id');
+                const messageBody = this.getAttribute('data-message-body');
+
+                // Update the modal content before showing
+                const modal = document.getElementById('messageModal');
+                const modalTitle = modal.querySelector('.modal-title');
+                const modalBody = modal.querySelector('.modal-body');
+
+                modalTitle.textContent = `Message Details #${messageId}`;
+                modalBody.innerHTML = `<pre style="white-space: pre-wrap; word-break: break-word;">${messageBody}</pre>`;
+
+                // Store the message data in a temporary global variable
+                window.currentMessageData = {
+                  id: messageId,
+                  body: messageBody
+                };
+
+                // Create a temporary button to trigger the modal
+                const tempButton = document.createElement('button');
+                tempButton.style.display = 'none';
+                tempButton.setAttribute('data-bs-toggle', 'modal');
+                tempButton.setAttribute('data-bs-target', '#messageModal');
+                document.body.appendChild(tempButton);
+
+                // Trigger the modal via the temporary button
+                const clickEvent = new MouseEvent('click', {
+                  view: window,
+                  bubbles: true,
+                  cancelable: true
+                });
+                tempButton.dispatchEvent(clickEvent);
+
+                // Clean up the temporary button
+                document.body.removeChild(tempButton);
+              }
+            });
+
             messagesTableBody.appendChild(row);
           });
 
@@ -802,6 +851,62 @@
         // Initialize the table
         fetchMessages();
       });
+
+      // Add event listener for modal to show message details
+      document.addEventListener('DOMContentLoaded', function() {
+        const messageModal = document.getElementById('messageModal');
+
+        messageModal.addEventListener('show.bs.modal', function(event) {
+          // Check if message data was set via row click (stored in global variable)
+          if (window.currentMessageData) {
+            const messageBody = window.currentMessageData.body;
+            const messageId = window.currentMessageData.id;
+
+            // Update the modal's content
+            const modalBody = messageModal.querySelector('.modal-body');
+            const modalTitle = messageModal.querySelector('.modal-title');
+
+            modalTitle.textContent = `Message Details #${messageId}`;
+            modalBody.innerHTML = `<pre style="white-space: pre-wrap; word-break: break-word;">${messageBody}</pre>`;
+
+            // Clear the temporary data
+            window.currentMessageData = null;
+          } else {
+            // Fallback to button data (original functionality for the View button)
+            const button = event.relatedTarget;
+            const messageBody = button.getAttribute('data-message-body');
+            const messageId = button.getAttribute('data-message-id');
+
+            // Update the modal's content
+            const modalBody = messageModal.querySelector('.modal-body');
+            const modalTitle = messageModal.querySelector('.modal-title');
+
+            modalTitle.textContent = `Message Details #${messageId}`;
+            modalBody.innerHTML = `<pre style="white-space: pre-wrap; word-break: break-word;">${messageBody}</pre>`;
+          }
+        });
+
+        // Row click handlers are set up in the renderTable function
+        // The new approach uses data-bs attributes which work automatically with Bootstrap/Tabler
+      });
     </script>
+
+    <!-- Modal for viewing message details -->
+    <div class="modal modal-blur fade" id="messageModal" tabindex="-1" role="dialog" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Message Details</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <!-- Message content will be populated by JavaScript -->
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
   </body>
 </html>

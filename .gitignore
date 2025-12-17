@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Database files
+*.db
+*.sqlite
+data/*.sqlite
+
+# Log files
+logs/
+*.log
+
+# Session data
+wa-session/
+
+# Cache directories
+.wwebjs_cache/
+.nyc_output/
+coverage/
+
+# OS generated files
+.DS_Store
+Thumbs.db

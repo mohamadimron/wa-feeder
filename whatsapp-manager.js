@@ -407,6 +407,12 @@ class WhatsAppManager {
     });
 
     this.client.on('message_reaction', async (reaction) => {
+      // Check if reaction.msg is available
+      if (!reaction.msg || !reaction.msg.from) {
+        this.logger.warn(`Reaction received but message data is incomplete: ${reaction.reaction}`);
+        return; // Exit early if message info is not available
+      }
+
       this.logger.info(`Reaction received: ${reaction.reaction} from ${reaction.msg.from}`);
 
       // Store the reaction as a separate record or update message with reaction
@@ -423,7 +429,7 @@ class WhatsAppManager {
         await this.postgresDb.query(updateQuery, [reaction.msg.id._serialized, `reacted_${reaction.reaction}`]);
         this.logger.info(`Reaction ${reaction.reaction} recorded for message ${reaction.msg.id._serialized}`);
       } catch (error) {
-        this.logger.error(`Error updating reaction for ${reaction.msg.id._serialized}:`, error.message);
+        this.logger.error(`Error updating reaction for ${reaction.msg?.id?._serialized || 'unknown'}:`, error.message);
       }
 
       this.logEvent('info', `Reaction received: ${reaction.reaction} from ${reaction.msg.from}`);
