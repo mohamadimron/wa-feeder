@@ -2871,3 +2871,143 @@
 {"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-17T14:48:03.477Z"}
 {"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-17T14:48:03.521Z"}
 {"level":"info","message":"Log inserted into DB with ID 683","service":"dashboard-app","timestamp":"2025-12-17T14:48:03.527Z"}
+{"level":"info","message":"Server is running on port 4000","service":"dashboard-app","timestamp":"2025-12-17T15:08:15.028Z"}
+{"level":"info","message":"Connected to SQLite database.","service":"dashboard-app","timestamp":"2025-12-17T15:08:15.033Z"}
+{"level":"info","message":"Logs table ready.","service":"dashboard-app","timestamp":"2025-12-17T15:08:15.041Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-17T15:08:16.520Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-17T15:08:18.391Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-17T15:08:18.604Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-17T15:08:18.672Z"}
+{"level":"info","message":"Log inserted into DB with ID 684","service":"dashboard-app","timestamp":"2025-12-17T15:08:18.680Z"}
+{"level":"info","message":"Starting WhatsApp connection...","service":"dashboard-app","timestamp":"2025-12-17T15:08:20.031Z"}
+{"level":"info","message":"Loading: 95% - WhatsApp","service":"dashboard-app","timestamp":"2025-12-17T15:08:24.922Z"}
+{"level":"info","message":"Loading: 95% - WhatsApp","service":"dashboard-app","timestamp":"2025-12-17T15:08:24.923Z"}
+{"level":"info","message":"WhatsApp authentication successful","service":"dashboard-app","timestamp":"2025-12-17T15:08:25.884Z"}
+{"level":"info","message":"WhatsApp authentication successful","service":"dashboard-app","timestamp":"2025-12-17T15:08:25.885Z"}
+{"level":"info","message":"Loading: 99% - WhatsApp","service":"dashboard-app","timestamp":"2025-12-17T15:08:26.002Z"}
+{"level":"info","message":"Loading: 99% - WhatsApp","service":"dashboard-app","timestamp":"2025-12-17T15:08:26.002Z"}
+{"level":"info","message":"WhatsApp client is ready","service":"dashboard-app","timestamp":"2025-12-17T15:08:26.141Z"}
+{"level":"info","message":"WhatsApp client is ready and connected","service":"dashboard-app","timestamp":"2025-12-17T15:08:26.142Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-17T15:09:40.601Z"}
+{"level":"info","message":"WhatsApp connection state changed: OPENING","service":"dashboard-app","timestamp":"2025-12-17T17:55:56.435Z"}
+{"level":"info","message":"Connection state changed to: OPENING","service":"dashboard-app","timestamp":"2025-12-17T17:55:56.435Z"}
+{"level":"info","message":"WhatsApp connection state changed: PAIRING","service":"dashboard-app","timestamp":"2025-12-17T17:55:57.633Z"}
+{"level":"info","message":"Connection state changed to: PAIRING","service":"dashboard-app","timestamp":"2025-12-17T17:55:57.633Z"}
+{"level":"info","message":"WhatsApp connection state changed: CONNECTED","service":"dashboard-app","timestamp":"2025-12-17T17:55:57.636Z"}
+{"level":"info","message":"Connection state changed to: CONNECTED","service":"dashboard-app","timestamp":"2025-12-17T17:55:57.636Z"}
+{"level":"info","message":"WhatsApp connection state changed: OPENING","service":"dashboard-app","timestamp":"2025-12-17T19:37:28.628Z"}
+{"level":"info","message":"Connection state changed to: OPENING","service":"dashboard-app","timestamp":"2025-12-17T19:37:28.629Z"}
+{"level":"info","message":"WhatsApp connection state changed: PAIRING","service":"dashboard-app","timestamp":"2025-12-17T19:37:29.551Z"}
+{"level":"info","message":"Connection state changed to: PAIRING","service":"dashboard-app","timestamp":"2025-12-17T19:37:29.551Z"}
+{"level":"info","message":"WhatsApp connection state changed: CONNECTED","service":"dashboard-app","timestamp":"2025-12-17T19:37:29.553Z"}
+{"level":"info","message":"Connection state changed to: CONNECTED","service":"dashboard-app","timestamp":"2025-12-17T19:37:29.553Z"}
+{"level":"info","message":"WhatsApp connection state changed: OPENING","service":"dashboard-app","timestamp":"2025-12-17T21:06:24.540Z"}
+{"level":"info","message":"Connection state changed to: OPENING","service":"dashboard-app","timestamp":"2025-12-17T21:06:24.540Z"}
+{"level":"info","message":"WhatsApp connection state changed: PAIRING","service":"dashboard-app","timestamp":"2025-12-17T21:06:25.643Z"}
+{"level":"info","message":"Connection state changed to: PAIRING","service":"dashboard-app","timestamp":"2025-12-17T21:06:25.643Z"}
+{"level":"info","message":"WhatsApp connection state changed: CONNECTED","service":"dashboard-app","timestamp":"2025-12-17T21:06:25.645Z"}
+{"level":"info","message":"Connection state changed to: CONNECTED","service":"dashboard-app","timestamp":"2025-12-17T21:06:25.645Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-17T22:51:17.514Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-17T22:51:17.882Z"}
+{"level":"info","message":"Log inserted into DB with ID 699","service":"dashboard-app","timestamp":"2025-12-17T22:51:17.890Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-17T22:52:24.242Z"}
+{"level":"info","message":"WhatsApp connection state changed: OPENING","service":"dashboard-app","timestamp":"2025-12-17T22:56:22.301Z"}
+{"level":"info","message":"Connection state changed to: OPENING","service":"dashboard-app","timestamp":"2025-12-17T22:56:22.302Z"}
+{"level":"info","message":"WhatsApp connection state changed: PAIRING","service":"dashboard-app","timestamp":"2025-12-17T22:56:23.177Z"}
+{"level":"info","message":"Connection state changed to: PAIRING","service":"dashboard-app","timestamp":"2025-12-17T22:56:23.178Z"}
+{"level":"info","message":"WhatsApp connection state changed: CONNECTED","service":"dashboard-app","timestamp":"2025-12-17T22:56:23.180Z"}
+{"level":"info","message":"Connection state changed to: CONNECTED","service":"dashboard-app","timestamp":"2025-12-17T22:56:23.180Z"}
+{"level":"info","message":"Contact 119688491208786@lid joined the group","service":"dashboard-app","timestamp":"2025-12-17T23:12:16.603Z"}
+{"level":"info","message":"Contact joined the group: 120363420802971186@g.us","service":"dashboard-app","timestamp":"2025-12-17T23:12:16.603Z"}
+{"level":"info","message":"Contact 119688491208786@lid joined the group","service":"dashboard-app","timestamp":"2025-12-17T23:12:18.896Z"}
+{"level":"info","message":"Contact joined the group: 120363420802971186@g.us","service":"dashboard-app","timestamp":"2025-12-17T23:12:18.896Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-18T01:31:44.210Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-18T01:31:44.275Z"}
+{"level":"info","message":"Log inserted into DB with ID 705","service":"dashboard-app","timestamp":"2025-12-18T01:31:44.284Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-18T01:31:46.468Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-18T01:31:46.573Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-18T01:31:46.673Z"}
+{"level":"info","message":"Log inserted into DB with ID 706","service":"dashboard-app","timestamp":"2025-12-18T01:31:46.683Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-18T01:32:33.403Z"}
+{"level":"info","message":"Message created: Fund Accounting Operations - DBS Bank\n\nBusiness Fu...","service":"dashboard-app","timestamp":"2025-12-18T02:12:59.838Z"}
+{"level":"info","message":"Message created: Fund Accounting Operations - DBS Bank\n\nBusiness Fu...","service":"dashboard-app","timestamp":"2025-12-18T02:12:59.839Z"}
+{"level":"info","message":"Received message from 120363420802971186@g.us: Fund Accounting Operations - DBS Bank\n\nBusiness Fu...","service":"dashboard-app","timestamp":"2025-12-18T02:12:59.840Z"}
+{"level":"info","message":"Message false_120363420802971186@g.us_3EB0C515422AA3FD42629D_119688491208786@lid stored with DB ID: 32","service":"dashboard-app","timestamp":"2025-12-18T02:12:59.864Z"}
+{"level":"info","message":"Message received from 120363420802971186@g.us: Fund Accounting Operations - DBS Bank\n\nBusiness Fu...","service":"dashboard-app","timestamp":"2025-12-18T02:12:59.864Z"}
+{"level":"info","message":"Message created: Internal Audit Officer - PT Panin Sekuritas Tbk\n\nA...","service":"dashboard-app","timestamp":"2025-12-18T02:44:15.128Z"}
+{"level":"info","message":"Message created: Internal Audit Officer - PT Panin Sekuritas Tbk\n\nA...","service":"dashboard-app","timestamp":"2025-12-18T02:44:15.129Z"}
+{"level":"info","message":"Received message from 120363420802971186@g.us: Internal Audit Officer - PT Panin Sekuritas Tbk\n\nA...","service":"dashboard-app","timestamp":"2025-12-18T02:44:15.130Z"}
+{"level":"info","message":"Message false_120363420802971186@g.us_3EB053BFC7460E2E3B223F_119688491208786@lid stored with DB ID: 33","service":"dashboard-app","timestamp":"2025-12-18T02:44:15.155Z"}
+{"level":"info","message":"Message received from 120363420802971186@g.us: Internal Audit Officer - PT Panin Sekuritas Tbk\n\nA...","service":"dashboard-app","timestamp":"2025-12-18T02:44:15.156Z"}
+{"level":"info","message":"Message created: Android Frontend Engineer (UI) - PT NH Korindo Sek...","service":"dashboard-app","timestamp":"2025-12-18T02:44:21.122Z"}
+{"level":"info","message":"Message created: Android Frontend Engineer (UI) - PT NH Korindo Sek...","service":"dashboard-app","timestamp":"2025-12-18T02:44:21.123Z"}
+{"level":"info","message":"Received message from 120363420802971186@g.us: Android Frontend Engineer (UI) - PT NH Korindo Sek...","service":"dashboard-app","timestamp":"2025-12-18T02:44:21.123Z"}
+{"level":"info","message":"Message false_120363420802971186@g.us_3EB02EF2B898F568566E35_119688491208786@lid stored with DB ID: 34","service":"dashboard-app","timestamp":"2025-12-18T02:44:21.129Z"}
+{"level":"info","message":"Message received from 120363420802971186@g.us: Android Frontend Engineer (UI) - PT NH Korindo Sek...","service":"dashboard-app","timestamp":"2025-12-18T02:44:21.130Z"}
+{"level":"info","message":"Message created: Android Developer (Mobile Training System) - PT NH...","service":"dashboard-app","timestamp":"2025-12-18T02:44:30.724Z"}
+{"level":"info","message":"Message created: Android Developer (Mobile Training System) - PT NH...","service":"dashboard-app","timestamp":"2025-12-18T02:44:30.724Z"}
+{"level":"info","message":"Received message from 120363420802971186@g.us: Android Developer (Mobile Training System) - PT NH...","service":"dashboard-app","timestamp":"2025-12-18T02:44:30.725Z"}
+{"level":"info","message":"Message false_120363420802971186@g.us_3EB007A7FD102C75114AAB_119688491208786@lid stored with DB ID: 35","service":"dashboard-app","timestamp":"2025-12-18T02:44:30.729Z"}
+{"level":"info","message":"Message received from 120363420802971186@g.us: Android Developer (Mobile Training System) - PT NH...","service":"dashboard-app","timestamp":"2025-12-18T02:44:30.729Z"}
+{"level":"info","message":"Message created: PT RHB Sekuritas Indonesia is hiring for Senior Ap...","service":"dashboard-app","timestamp":"2025-12-18T02:51:28.827Z"}
+{"level":"info","message":"Message created: PT RHB Sekuritas Indonesia is hiring for Senior Ap...","service":"dashboard-app","timestamp":"2025-12-18T02:51:28.827Z"}
+{"level":"info","message":"Received message from 120363420802971186@g.us: PT RHB Sekuritas Indonesia is hiring for Senior Ap...","service":"dashboard-app","timestamp":"2025-12-18T02:51:28.828Z"}
+{"level":"info","message":"Message false_120363420802971186@g.us_3EB0B1E1E02C2DB77D1590_119688491208786@lid stored with DB ID: 36","service":"dashboard-app","timestamp":"2025-12-18T02:51:29.335Z"}
+{"level":"info","message":"Message received from 120363420802971186@g.us: PT RHB Sekuritas Indonesia is hiring for Senior Ap...","service":"dashboard-app","timestamp":"2025-12-18T02:51:29.335Z"}
+{"level":"info","message":"Message created: Investment Specialist - Indo Premier Sekuritas\n\nWe...","service":"dashboard-app","timestamp":"2025-12-18T02:55:11.291Z"}
+{"level":"info","message":"Message created: Investment Specialist - Indo Premier Sekuritas\n\nWe...","service":"dashboard-app","timestamp":"2025-12-18T02:55:11.291Z"}
+{"level":"info","message":"Received message from 120363420802971186@g.us: Investment Specialist - Indo Premier Sekuritas\n\nWe...","service":"dashboard-app","timestamp":"2025-12-18T02:55:11.293Z"}
+{"level":"info","message":"Message false_120363420802971186@g.us_3EB025906B9C3744173843_119688491208786@lid stored with DB ID: 37","service":"dashboard-app","timestamp":"2025-12-18T02:55:11.319Z"}
+{"level":"info","message":"Message received from 120363420802971186@g.us: Investment Specialist - Indo Premier Sekuritas\n\nWe...","service":"dashboard-app","timestamp":"2025-12-18T02:55:11.319Z"}
+{"level":"info","message":"Contact 119688491208786@lid joined the group","service":"dashboard-app","timestamp":"2025-12-18T02:55:39.275Z"}
+{"level":"info","message":"Contact joined the group: 120363420802971186@g.us","service":"dashboard-app","timestamp":"2025-12-18T02:55:39.275Z"}
+{"level":"info","message":"Contact 119688491208786@lid joined the group","service":"dashboard-app","timestamp":"2025-12-18T02:56:47.185Z"}
+{"level":"info","message":"Contact joined the group: 120363420802971186@g.us","service":"dashboard-app","timestamp":"2025-12-18T02:56:47.185Z"}
+{"level":"info","message":"Message created: IT Network Security Engineer - PT NH Korindo Sekur...","service":"dashboard-app","timestamp":"2025-12-18T03:57:12.467Z"}
+{"level":"info","message":"Message created: IT Network Security Engineer - PT NH Korindo Sekur...","service":"dashboard-app","timestamp":"2025-12-18T03:57:12.467Z"}
+{"level":"info","message":"Received message from 120363420802971186@g.us: IT Network Security Engineer - PT NH Korindo Sekur...","service":"dashboard-app","timestamp":"2025-12-18T03:57:12.468Z"}
+{"level":"info","message":"Message false_120363420802971186@g.us_3EB09AD2439ECE6E1B4A9E_119688491208786@lid stored with DB ID: 38","service":"dashboard-app","timestamp":"2025-12-18T03:57:12.497Z"}
+{"level":"info","message":"Message received from 120363420802971186@g.us: IT Network Security Engineer - PT NH Korindo Sekur...","service":"dashboard-app","timestamp":"2025-12-18T03:57:12.497Z"}
+{"level":"info","message":"Message ack status: UNKNOWN","service":"dashboard-app","timestamp":"2025-12-18T04:01:18.861Z"}
+{"level":"info","message":"Message status: UNKNOWN","service":"dashboard-app","timestamp":"2025-12-18T04:01:18.862Z"}
+{"level":"info","message":"Message edited: IT Network Security Engineer -... -> IT Network Security Engineer -...","service":"dashboard-app","timestamp":"2025-12-18T04:01:18.865Z"}
+{"level":"info","message":"Message false_120363420802971186@g.us_3EB09AD2439ECE6E1B4A9E_119688491208786@lid body updated in database","service":"dashboard-app","timestamp":"2025-12-18T04:01:18.893Z"}
+{"level":"info","message":"Message edited: IT Network Security Engineer -... -> IT Network Security Engineer -...","service":"dashboard-app","timestamp":"2025-12-18T04:01:18.893Z"}
+{"level":"info","message":"Message created: Follow this link to join Loker Pasar Modal Group\nh...","service":"dashboard-app","timestamp":"2025-12-18T04:15:57.113Z"}
+{"level":"info","message":"Message created: Follow this link to join Loker Pasar Modal Group\nh...","service":"dashboard-app","timestamp":"2025-12-18T04:15:57.113Z"}
+{"level":"info","message":"Received message from 120363420802971186@g.us: Follow this link to join Loker Pasar Modal Group\nh...","service":"dashboard-app","timestamp":"2025-12-18T04:15:57.114Z"}
+{"level":"info","message":"Message false_120363420802971186@g.us_3EB0163EA9138889BBD426_119688491208786@lid stored with DB ID: 39","service":"dashboard-app","timestamp":"2025-12-18T04:15:57.513Z"}
+{"level":"info","message":"Message received from 120363420802971186@g.us: Follow this link to join Loker Pasar Modal Group\nh...","service":"dashboard-app","timestamp":"2025-12-18T04:15:57.514Z"}
+{"level":"info","message":"Message created: Equity Sales - PT Kiwoom Sekuritas Indonesia \n\nKey...","service":"dashboard-app","timestamp":"2025-12-18T04:28:04.246Z"}
+{"level":"info","message":"Message created: Equity Sales - PT Kiwoom Sekuritas Indonesia \n\nKey...","service":"dashboard-app","timestamp":"2025-12-18T04:28:04.246Z"}
+{"level":"info","message":"Received message from 120363420802971186@g.us: Equity Sales - PT Kiwoom Sekuritas Indonesia \n\nKey...","service":"dashboard-app","timestamp":"2025-12-18T04:28:04.247Z"}
+{"level":"info","message":"Message false_120363420802971186@g.us_3EB0AEA301293A4989FDFC_119688491208786@lid stored with DB ID: 40","service":"dashboard-app","timestamp":"2025-12-18T04:28:04.272Z"}
+{"level":"info","message":"Message received from 120363420802971186@g.us: Equity Sales - PT Kiwoom Sekuritas Indonesia \n\nKey...","service":"dashboard-app","timestamp":"2025-12-18T04:28:04.272Z"}
+{"level":"info","message":"Message created: Equity Manager - PT Tancorp Abadi Nusantara \n\n•\tAn...","service":"dashboard-app","timestamp":"2025-12-18T04:35:24.749Z"}
+{"level":"info","message":"Message created: Equity Manager - PT Tancorp Abadi Nusantara \n\n•\tAn...","service":"dashboard-app","timestamp":"2025-12-18T04:35:24.750Z"}
+{"level":"info","message":"Received message from 120363420802971186@g.us: Equity Manager - PT Tancorp Abadi Nusantara \n\n•\tAn...","service":"dashboard-app","timestamp":"2025-12-18T04:35:24.751Z"}
+{"level":"info","message":"Message false_120363420802971186@g.us_3EB0D99BE267D43E86A006_119688491208786@lid stored with DB ID: 41","service":"dashboard-app","timestamp":"2025-12-18T04:35:24.777Z"}
+{"level":"info","message":"Message received from 120363420802971186@g.us: Equity Manager - PT Tancorp Abadi Nusantara \n\n•\tAn...","service":"dashboard-app","timestamp":"2025-12-18T04:35:24.777Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-18T05:34:30.790Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-18T05:34:31.100Z"}
+{"level":"info","message":"Log inserted into DB with ID 731","service":"dashboard-app","timestamp":"2025-12-18T05:34:31.108Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-18T05:34:32.517Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-18T05:34:32.849Z"}
+{"level":"info","message":"Log inserted into DB with ID 732","service":"dashboard-app","timestamp":"2025-12-18T05:34:32.859Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-18T05:35:13.866Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-18T05:35:15.431Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-18T05:35:20.492Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-18T05:35:22.396Z"}
+{"level":"info","message":"Log inserted into DB with ID 733","service":"dashboard-app","timestamp":"2025-12-18T05:35:22.404Z"}
+{"level":"info","message":"Client disconnected from Socket.IO","service":"dashboard-app","timestamp":"2025-12-18T05:39:31.183Z"}
+{"level":"info","message":"Contact 157372064518301@lid joined the group","service":"dashboard-app","timestamp":"2025-12-18T06:39:07.678Z"}
+{"level":"info","message":"Contact joined the group: 120363420802971186@g.us","service":"dashboard-app","timestamp":"2025-12-18T06:39:07.679Z"}
+{"level":"info","message":"WhatsApp connection state changed: OPENING","service":"dashboard-app","timestamp":"2025-12-18T08:25:07.435Z"}
+{"level":"info","message":"Connection state changed to: OPENING","service":"dashboard-app","timestamp":"2025-12-18T08:25:07.435Z"}
+{"level":"info","message":"WhatsApp connection state changed: PAIRING","service":"dashboard-app","timestamp":"2025-12-18T08:25:08.563Z"}
+{"level":"info","message":"Connection state changed to: PAIRING","service":"dashboard-app","timestamp":"2025-12-18T08:25:08.564Z"}
+{"level":"info","message":"WhatsApp connection state changed: CONNECTED","service":"dashboard-app","timestamp":"2025-12-18T08:25:08.565Z"}
+{"level":"info","message":"Connection state changed to: CONNECTED","service":"dashboard-app","timestamp":"2025-12-18T08:25:08.566Z"}
+{"level":"info","message":"New client connected via Socket.IO","service":"dashboard-app","timestamp":"2025-12-18T10:58:59.395Z"}
+{"level":"info","message":"Client connected and loaded page.","service":"dashboard-app","timestamp":"2025-12-18T10:58:59.556Z"}
+{"level":"info","message":"Log inserted into DB with ID 738","service":"dashboard-app","timestamp":"2025-12-18T10:58:59.567Z"}

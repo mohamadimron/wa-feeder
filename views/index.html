@@ -29,6 +29,21 @@
       .clickable-row:hover {
         background-color: var(--tblr-bg-color, #f8f9fa) !important;
       }
+
+      /* Style for messages table */
+      #messages-table-body td:nth-child(1) { /* No. column */
+        width: 1%;
+        white-space: nowrap;
+      }
+
+      #messages-table-body td:nth-child(2) { /* Message body column */
+        min-width: 200px;
+      }
+
+      #messages-table-body td:nth-child(3) { /* Actions column */
+        width: 1%;
+        white-space: nowrap;
+      }
     </style>
   </head>
   <body >
@@ -657,8 +672,8 @@
             row.classList.add('clickable-row');
             row.innerHTML = `
               <td>${messageIndex + 1}</td>
-              <td title="${message.body || ''}">
-                <div class="text-truncate" style="max-width: 400px;">
+              <td title="${message.body || ''}" class="text-truncate">
+                <div class="text-truncate">
                   ${escapeHtml(displayBody)}
                 </div>
               </td>
