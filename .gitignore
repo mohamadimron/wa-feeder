@@ -23,4 +23,4 @@ coverage/
 
 # OS generated files
 .DS_Store
-Thumbs.db
+Thumbs.dbnode_modules/
